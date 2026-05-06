@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Noto+Sans+Armenian:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Noto Sans Armenian", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Noto Sans Armenian", sans-serif;
+  
+  --color-arena-orange: #FF6B35;
+  --color-arena-cyan: #00A8E8;
+  --color-arena-yellow: #FFB300;
+  --color-arena-dark: #1B262C;
+  --color-arena-light: #BBE1FA;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-white font-sans antialiased overflow-x-hidden;
+    background: radial-gradient(circle at top, #1B262C 0%, #0F172A 100%);
+  }
+}
+
+.stadium-card {
+  @apply bg-slate-800/80 backdrop-blur-md border-4 border-slate-700 rounded-[32px] shadow-2xl;
+}
+
+.player-gor {
+  @apply border-arena-cyan shadow-[0_0_20px_rgba(0,168,232,0.3)];
+}
+
+.player-gayane {
+  @apply border-arena-orange shadow-[0_0_20px_rgba(255,107,53,0.3)];
+}
+
+.btn-stadium {
+  @apply px-10 py-5 rounded-2xl font-black text-2xl uppercase tracking-wider transition-all transform active:scale-95 shadow-xl;
+}
+
+.btn-next {
+  @apply bg-arena-yellow text-slate-900 border-b-8 border-yellow-700 hover:border-b-4 hover:translate-y-1;
+}
+
+.btn-cyan {
+  @apply bg-arena-cyan text-white border-b-8 border-sky-800 hover:border-b-4 hover:translate-y-1;
+}
+
+.btn-orange {
+  @apply bg-arena-orange text-white border-b-8 border-orange-800 hover:border-b-4 hover:translate-y-1;
+}
+
